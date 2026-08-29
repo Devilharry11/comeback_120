@@ -1,0 +1,14 @@
+{
+  "name": "comeback-120",
+  "version": "1.0.0",
+  "private": true,
+  "description": "120-day personal comeback system — static frontend backed by Supabase (Postgres + Auth).",
+  "scripts": {
+    "build": "node build.js",
+    "start": "npx --yes serve dist -l 3000",
+    "dev": "node build.js && npx --yes serve dist -l 3000"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
